@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lakshdeep Singh
 
-🎓 B.Tech CSE (Artificial Intelligence & Data Science) | 2nd Year
+🎓 B.Tech CSE (Artificial Intelligence & Data Science) | 3rd Year
 🤖 Aspiring AI Engineer
 
 ---
